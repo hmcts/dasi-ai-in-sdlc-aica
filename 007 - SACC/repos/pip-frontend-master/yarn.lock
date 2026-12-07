@@ -9536,9 +9536,9 @@ __metadata:
   linkType: hard
 
 "i18next-http-middleware@npm:^3.3.2":
-  version: 3.3.2
-  resolution: "i18next-http-middleware@npm:3.3.2"
-  checksum: a67fd5b28a579007506f90d669e8fd8d4799d3851fa4807b4b7877c328e36ff8b93082afa01598b9ed9ec88268d0fe8c972ee85672483b3202f167f12eb37c7a
+  version: 3.11.2
+  resolution: "i18next-http-middleware@npm:3.11.2"
+  checksum: 909f25b82bfaa25e7a1c0dd037611117349a526499ccbecf9409cf10bae01b361cbf96eb5c3ca64099d43e13e225be9f4a7b394ce462b9e77059950d93f11029
   languageName: node
   linkType: hard
 
